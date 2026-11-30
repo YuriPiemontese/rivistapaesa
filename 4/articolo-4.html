@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gonfiano i polmoni – Rivista Paesà</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS Principale (risale di due livelli) -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../assets/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="RivistaPaesà" />
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest" />
+</head>
+<body>
+
+  <!-- Componente Header -->
+  <header id="site-header"></header>
+
+  <!-- Hero Banner 100% Width (nella cartella 4/banner/) -->
+  <section class="hero-banner">
+    <img src="banner/banner4a.jpg" alt="Banner Gonfiano i polmoni">
+  </section>
+
+  <main>
+    <article class="articolo-container">
+
+      <a href="../../index.html" class="caption back-link">&#8592; torna alla home</a>
+
+      <!-- Intestazione Articolo -->
+      <div style="margin-bottom: 40px;">
+        <h1 style="font-size: 2.8rem; line-height: 1.2; margin-bottom: 15px;">GONFIANO I POLMONI</h1>
+        <div>
+          <a href="../../redattori/nigrodomenico/index.html" class="autore-link">di Domenico Nigro</a>
+        </div>
+      </div>
+
+      <div class="articolo-corpo">
+        <pre style="font-family: inherit; white-space: pre; overflow-x: auto; line-height: 1.65; margin: 0 0 36px 0;">Gonfiano i polmoni
+Le crepe sul muro
+Del passato non ignoto, ma scuro
+Imitando le luci dei lampioni
+Nelle sere. C’era una volta un calzolaio,
+Come l’arte e le lettere,
+Come sigarette ~ strozzate — nella bocca
+Di un bicchiere.
+
+                           Marmo in rovina
+Il corpo........         non ha sete
+Ma siede.
+
+              Sbuffano dalle sedie
+
+I ricordi
+                     gracchiando;
+                           e dal solaio
+
+Lacrime
+       (o)
+          remoti passi
+                    stramazzano al suolo –
+
+Mormorando,
+Scolpendo
+Nell’occhio
+
+                i silenzi di mucide vite e
+                il loro vuoto (im)moto:</pre>
+
+        <!-- Immagine 1 -->
+        <div class="articolo-img">
+          <img src="1.png" alt="Foto 1">
+        </div>
+
+        <!-- Firma finale autore -->
+        <div style="margin-top: 50px; text-align: left;">
+          <a href="../../redattori/nigrodomenico/index.html" class="autore-link">di Domenico Nigro</a>
+        </div>
+
+        <!-- Call to Action Instagram Centrale con molta aria laterale -->
+        <div style="margin: 40px 40px 60px 40px; padding: 35px 20px; text-align: center; border-top: 1px solid rgba(70, 66, 40, 0.2); border-bottom: 1px solid rgba(70, 66, 40, 0.2);">
+          <p class="caption" style="font-size: 1.05rem; margin-bottom: 20px; color: #464228;">
+            Seguici sulla nostra pagina Instagram per non perdere neanche un articolo
+          </p>
+          <a href="https://www.instagram.com/rivista.paesa/" target="_blank" rel="noopener noreferrer" class="btn-instagram" style="display: inline-block; background-color: #464228; color: #f7f3eb; border: 1px solid #464228; padding: 10px 22px; text-decoration: none; font-family: 'TrixiePro', monospace; font-size: 0.95rem;">
+            @rivista.paesa
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Componente Footer -->
+  <footer id="site-footer"></footer>
+
+  <!-- Script Caricamento Componenti Modulari -->
+  <script>
+    function loadComponent(id, file, prefix = '') {
+      fetch(file)
+        .then(res => res.text())
+        .then(data => {
+          let html = data.replace(/\{\{base\}\}/g, prefix);
+          document.getElementById(id).innerHTML = html;
+        })
+        .catch(err => console.error('Errore caricamento componente:', err));
+    }
+
+    loadComponent('site-header', '../../components/header.html', '../../');
+    loadComponent('site-footer', '../../components/footer.html', '../../');
+  </script>
+
+</body>
+</html>
