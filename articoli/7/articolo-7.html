@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coperta stonata – Rivista Paesà</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS Principale (risale di due livelli) -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../assets/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="RivistaPaesà" />
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest" />
+</head>
+<body>
+
+  <!-- Componente Header -->
+  <header id="site-header"></header>
+
+  <!-- Hero Banner 100% Width (nella cartella 7/banner/) -->
+  <section class="hero-banner">
+    <img src="banner/banner7a.jpg" alt="Banner Coperta stonata">
+  </section>
+
+  <main>
+    <article class="articolo-container">
+
+      <a href="../../index.html" class="caption back-link">&#8592; torna alla home</a>
+
+      <!-- Intestazione Articolo -->
+      <div style="margin-bottom: 40px;">
+        <h1 style="font-size: 2.8rem; line-height: 1.2; margin-bottom: 15px;">COPERTA STONATA</h1>
+        <div>
+          <a href="../../redattori/decclesiaannalaura/index.html" class="autore-link">di Anna Laura D’Ecclesia</a>
+        </div>
+      </div>
+
+      <div class="articolo-corpo">
+        <p>C'è qualcosa che non suona.<br>
+        Una nota che stona?<br>
+        Un bottone staccato?<br>
+        Un pantalone strappato?<br>
+        No, no, parlo di dentro. Di quello che sento.<br>
+        Ma sempre, o è una cosa del momento?<br>
+        Non lo so, lo capisco a stento.<br>
+        Una ferita aperta?<br>
+        No, no, una coperta.<br>
+        Una coperta?<br>
+        Che mi blocca e non mi fa respirare.<br>
+        Appena mi muovo, mi inizia a stritolare.<br>
+        Non mi riesco a liberare.<br>
+        Hai provato a stare ferma, a restare?<br>
+        Stare ferma?<br>
+        Non ti agitare, magari sei coperta perché hai bisogno di calore.<br>
+        Dici che è inverno, il letargo del cuore?<br>
+        Sì e magari, tra un po', ti sciogli al sole.<br>
+        Sto ferma allora?<br>
+        Per ora, amica mia, solo per ora.</p>
+
+        <!-- Firma finale autrice -->
+        <div style="margin-top: 50px; text-align: left;">
+          <a href="../../redattori/decclesiaannalaura/index.html" class="autore-link">di Anna Laura D’Ecclesia</a>
+        </div>
+
+        <!-- Call to Action Instagram Centrale con molta aria laterale -->
+        <div style="margin: 40px 40px 60px 40px; padding: 35px 20px; text-align: center; border-top: 1px solid rgba(70, 66, 40, 0.2); border-bottom: 1px solid rgba(70, 66, 40, 0.2);">
+          <p class="caption" style="font-size: 1.05rem; margin-bottom: 20px; color: #464228;">
+            Seguici sulla nostra pagina Instagram per non perdere neanche un articolo
+          </p>
+          <a href="https://www.instagram.com/rivista.paesa/" target="_blank" rel="noopener noreferrer" class="btn-instagram" style="display: inline-block; background-color: #464228; color: #f7f3eb; border: 1px solid #464228; padding: 10px 22px; text-decoration: none; font-family: 'TrixiePro', monospace; font-size: 0.95rem;">
+            @rivista.paesa
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Componente Footer -->
+  <footer id="site-footer"></footer>
+
+  <!-- Script Caricamento Componenti Modulari -->
+  <script>
+    function loadComponent(id, file, prefix = '') {
+      fetch(file)
+        .then(res => res.text())
+        .then(data => {
+          let html = data.replace(/\{\{base\}\}/g, prefix);
+          document.getElementById(id).innerHTML = html;
+        })
+        .catch(err => console.error('Errore caricamento componente:', err));
+    }
+
+    loadComponent('site-header', '../../components/header.html', '../../');
+    loadComponent('site-footer', '../../components/footer.html', '../../');
+  </script>
+
+</body>
+</html>
