@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vespro – Rivista Paesà</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS Principale (risale di due livelli) -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../assets/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="RivistaPaesà" />
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest" />
+</head>
+<body>
+
+  <!-- Componente Header -->
+  <header id="site-header"></header>
+
+  <!-- Hero Banner 100% Width (nella cartella 10/banner/) -->
+  <section class="hero-banner">
+    <img src="banner/banner10a.jpg" alt="Banner Vespro">
+  </section>
+
+  <main>
+    <article class="articolo-container">
+
+      <a href="../../index.html" class="caption back-link">&#8592; torna alla home</a>
+
+      <!-- Intestazione Articolo -->
+      <div style="margin-bottom: 40px;">
+        <h1 style="font-size: 2.8rem; line-height: 1.2; margin-bottom: 15px;">VESPRO</h1>
+        <div>
+          <a href="../../redattori/mastellonirebecca/index.html" class="autore-link">di Rebecca Mastelloni</a>
+        </div>
+      </div>
+
+      <div class="articolo-corpo">
+        <p>Spremo le meningi, traggo il succo della vita<br>
+        è quasi privo di sapore ma ha un retrogusto di fatica<br>
+        e anche se mi sforzo non c’è odore o consistenza<br>
+        solo gocce di memoria nutrono la mia pazienza.<br>
+        Così, a bocca aperta vago nella mente estranea<br>
+        alle cose della gente che transita simultanea<br>
+        ma non ne sento i passi, il silenzio taglia il fondo<br>
+        di un ingegno che risparmia anche il sonno.<br>
+        Approdo alle rive della mia coscienza<br>
+        sfuggo alle sfumature dell’apparenza<br>
+        poi l’afa sopraggiunge, quella della sera<br>
+        e il vento del mattino chiude le labbra in una preghiera.<br>
+        Mi rivolgo all’Altro ma la testa è china<br>
+        spero che mi colga, mi chiedo se mi abbia visto prima<br>
+        poi mi accorgo, non c’è nulla che funzioni<br>
+        se non per il bisogno che annaspa nei polmoni<br>
+        e produco tutto in funzione di un sospiro<br>
+        che desidero si intrecci col dolore come un grido.<br>
+        Non c’è sofferenza<br>
+        solo un sibilo latente dice - urta questa selce!<br>
+        Colma la tua assenza.</p>
+
+        <!-- Firma finale autrice -->
+        <div style="margin-top: 50px; text-align: left;">
+          <a href="../../redattori/mastellonirebecca/index.html" class="autore-link">di Rebecca Mastelloni</a>
+        </div>
+
+        <!-- Call to Action Instagram Centrale con molta aria laterale -->
+        <div style="margin: 40px 40px 60px 40px; padding: 35px 20px; text-align: center; border-top: 1px solid rgba(70, 66, 40, 0.2); border-bottom: 1px solid rgba(70, 66, 40, 0.2);">
+          <p class="caption" style="font-size: 1.05rem; margin-bottom: 20px; color: #464228;">
+            Seguici sulla nostra pagina Instagram per non perdere neanche un articolo
+          </p>
+          <a href="https://www.instagram.com/rivista.paesa/" target="_blank" rel="noopener noreferrer" class="btn-instagram" style="display: inline-block; background-color: #464228; color: #f7f3eb; border: 1px solid #464228; padding: 10px 22px; text-decoration: none; font-family: 'TrixiePro', monospace; font-size: 0.95rem;">
+            @rivista.paesa
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Componente Footer -->
+  <footer id="site-footer"></footer>
+
+  <!-- Script Caricamento Componenti Modulari -->
+  <script>
+    function loadComponent(id, file, prefix = '') {
+      fetch(file)
+        .then(res => res.text())
+        .then(data => {
+          let html = data.replace(/\{\{base\}\}/g, prefix);
+          document.getElementById(id).innerHTML = html;
+        })
+        .catch(err => console.error('Errore caricamento componente:', err));
+    }
+
+    loadComponent('site-header', '../../components/header.html', '../../');
+    loadComponent('site-footer', '../../components/footer.html', '../../');
+  </script>
+
+</body>
+</html>
