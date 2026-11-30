@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culodritto e caligine – Rivista Paesà</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS Principale (risale di due livelli) -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../../assets/favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="RivistaPaesà" />
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest" />
+</head>
+<body>
+
+  <!-- Componente Header -->
+  <header id="site-header"></header>
+
+  <!-- Hero Banner 100% Width (nella cartella 9/banner/) -->
+  <section class="hero-banner">
+    <img src="banner/banner9a.jpg" alt="Banner Culodritto e caligine">
+  </section>
+
+  <main>
+    <article class="articolo-container">
+
+      <a href="../../index.html" class="caption back-link">&#8592; torna alla home</a>
+
+      <!-- Intestazione Articolo -->
+      <div style="margin-bottom: 40px;">
+        <h1 style="font-size: 2.8rem; line-height: 1.2; margin-bottom: 15px;">CULODRITTO E CALIGINE</h1>
+        <div>
+          <a href="../../redattori/gm/index.html" class="autore-link">di G. M.</a>
+        </div>
+      </div>
+
+      <div class="articolo-corpo">
+        <p>Ce la potevamo permettere solo noi, col gusto del tragico della fossa, la caligine. L’arsura biblica che favorisce le fiamme delle stoppie, la mano assassina che ne fa scintilla e accentua il disastro, il caffè con ghiaccio e l’esodo al parco, l’acqua che lenisce il terrore ancestrale dello svenimento. Quella caligine unica, croce e delizia, mi riporta ai diari della motocicletta, ai viaggi impossibili, allo scontro con il reale.<br>
+        Ma il reale è anche questo, purtroppo.</p>
+
+        <p>La ventola gira da destra a sinistra in una panoramica. Il suono della chitarra di Santaolalla filtra attraverso le periferiche del device e il volto antico, spettrale, continua a guardare con una certa insistenza nella direzione dello specchio.</p>
+
+        <p>Si lascia intravedere, di sbieco, nella struttura opaca dei suoi pensieri, un mantra ripetuto una sola volta: “Com’è facile farsi un’inutile software di scienza, che confuso problema è adoprarela propria esperienza. “Lo dice ticchettando sulla parete post di insta, a mo’ di dettato, qualcuno che riporta qualcun altro.</p>
+
+        <p>La ventola riporta quella frase a un ricordo da bambino. 1995, fa caldo e una silhouette di un cinquenne a chiappe alte che cerca di lasciare la sua casa con l’armatura solo di sabot, canotta e mutandoni e l’arma: una sacca di giochi. L’essenziale per fuggire e l’evidente per tornare indietro. Un po’ gli si scuote qualcosa dentro. Quel bimbo era una sua cosa unica, come la caligine della sua terra e della sua storia, e gli rimane, ora, solo il nome di quella canzone: Guccini, Culodritto, a 43 gradi.</p>
+
+        <!-- Firma finale autore -->
+        <div style="margin-top: 50px; text-align: left;">
+          <a href="../../redattori/gm/index.html" class="autore-link">di G. M.</a>
+        </div>
+
+        <!-- Call to Action Instagram Centrale con molta aria laterale -->
+        <div style="margin: 40px 40px 60px 40px; padding: 35px 20px; text-align: center; border-top: 1px solid rgba(70, 66, 40, 0.2); border-bottom: 1px solid rgba(70, 66, 40, 0.2);">
+          <p class="caption" style="font-size: 1.05rem; margin-bottom: 20px; color: #464228;">
+            Seguici sulla nostra pagina Instagram per non perdere neanche un articolo
+          </p>
+          <a href="https://www.instagram.com/rivista.paesa/" target="_blank" rel="noopener noreferrer" class="btn-instagram" style="display: inline-block; background-color: #464228; color: #f7f3eb; border: 1px solid #464228; padding: 10px 22px; text-decoration: none; font-family: 'TrixiePro', monospace; font-size: 0.95rem;">
+            @rivista.paesa
+          </a>
+        </div>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Componente Footer -->
+  <footer id="site-footer"></footer>
+
+  <!-- Script Caricamento Componenti Modulari -->
+  <script>
+    function loadComponent(id, file, prefix = '') {
+      fetch(file)
+        .then(res => res.text())
+        .then(data => {
+          let html = data.replace(/\{\{base\}\}/g, prefix);
+          document.getElementById(id).innerHTML = html;
+        })
+        .catch(err => console.error('Errore caricamento componente:', err));
+    }
+
+    loadComponent('site-header', '../../components/header.html', '../../');
+    loadComponent('site-footer', '../../components/footer.html', '../../');
+  </script>
+
+</body>
+</html>
