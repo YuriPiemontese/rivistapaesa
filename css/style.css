@@ -35,6 +35,22 @@ body {
   overflow-x: hidden;
 }
 
+body.tema-standard {
+  background-color: #f7f3ebB;
+}
+
+body.tema-verde {
+  background-color: #f7fbee;
+}
+
+body.tema-blu {
+  background-color: #eefbf8;
+}
+
+body.tema-rosso {
+  background-color: #fbf1ee;
+}
+
 @keyframes comparsaBase {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
