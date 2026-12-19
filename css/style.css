@@ -327,6 +327,16 @@ section.sezione-sito:first-of-type {
   font-size: 0.9rem;
 }
 
+.card-link {
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+  text-decoration: underline;
+}
+
 /* ==========================================
    6. Struttura Articoli e Immagini
    ========================================== */
