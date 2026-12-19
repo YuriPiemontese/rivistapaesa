@@ -31,6 +31,19 @@
     .carosello-btn:focus-visible {
       opacity: 1;
     }
+
+    .card-banner {
+      display: block;
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      margin-bottom: 18px;
+      border: 1px solid rgba(70, 66, 40, 0.2);
+    }
+
+    .sezione-invertita .card-banner {
+      border-color: rgba(247, 243, 235, 0.25);
+    }
   </style>
 </head>
 <body>
@@ -46,31 +59,31 @@
         <button class="carosello-btn next" onclick="nextSlide()" aria-label="Avanti"><span>&#8250;</span></button>
 
         <div class="carosello-slides" id="caroselloSlides">
-  <div class="slide">
-    <picture>
-      <source media="(max-width: 767px)" srcset="assets/foto1m.jpg">
-      <img src="assets/foto1.jpg" alt="Foto 1" onerror="this.src='https://via.placeholder.com/1920x1080/d2a655/464228?text=Foto+1'">
-    </picture>
-  </div>
-  <div class="slide">
-    <picture>
-      <source media="(max-width: 767px)" srcset="assets/foto2m.jpg">
-      <img src="assets/foto2.jpg" alt="Foto 2" onerror="this.src='https://via.placeholder.com/1920x1080/a68342/ffffff?text=Foto+2'">
-    </picture>
-  </div>
-  <div class="slide">
-    <picture>
-      <source media="(max-width: 767px)" srcset="assets/foto3m.jpg">
-      <img src="assets/foto3.jpg" alt="Foto 3" onerror="this.src='https://via.placeholder.com/1920x1080/464228/ffffff?text=Foto+3'">
-    </picture>
-  </div>
-  <div class="slide">
-    <picture>
-      <source media="(max-width: 767px)" srcset="assets/foto4m.jpg">
-      <img src="assets/foto4.jpg" alt="Foto 4" onerror="this.src='https://via.placeholder.com/1920x1080/8a6a30/ffffff?text=Foto+4'">
-    </picture>
-  </div>
-</div>
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 767px)" srcset="assets/foto1m.jpg">
+              <img src="assets/foto1.jpg" alt="Foto 1" onerror="this.src='https://via.placeholder.com/1920x1080/d2a655/464228?text=Foto+1'">
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 767px)" srcset="assets/foto2m.jpg">
+              <img src="assets/foto2.jpg" alt="Foto 2" onerror="this.src='https://via.placeholder.com/1920x1080/a68342/ffffff?text=Foto+2'">
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 767px)" srcset="assets/foto3m.jpg">
+              <img src="assets/foto3.jpg" alt="Foto 3" onerror="this.src='https://via.placeholder.com/1920x1080/464228/ffffff?text=Foto+3'">
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 767px)" srcset="assets/foto4m.jpg">
+              <img src="assets/foto4.jpg" alt="Foto 4" onerror="this.src='https://via.placeholder.com/1920x1080/8a6a30/ffffff?text=Foto+4'">
+            </picture>
+          </div>
+        </div>
 
         <div class="hero-cascata">
           <a href="articoli/1/articolo-1.html" class="btn-articolo animato-base" id="heroBtn">Vai all'articolo</a>
@@ -87,6 +100,9 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
           <!-- Card Articolo 1 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/1/articolo-1.html">
+              <img src="articoli/1/banner/banner1a.jpg" alt="Banner Paz in provincia" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Articoli</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/1/articolo-1.html" style="color: #464228; text-decoration: none;">Paz in provincia</a>
@@ -102,6 +118,9 @@
 
           <!-- Card Articolo 3 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/3/articolo-3.html">
+              <img src="articoli/3/banner/banner3a.jpg" alt="Banner Tutto il mondo è paese" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Articoli</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/3/articolo-3.html" style="color: #464228; text-decoration: none;">Tutto il mondo è paese</a>
@@ -117,6 +136,9 @@
 
           <!-- Card Articolo 5 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/5/articolo-5.html">
+              <img src="articoli/5/banner/banner5a.jpg" alt="Banner Gli ultimi rituali collettivi" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Articoli</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/5/articolo-5.html" style="color: #464228; text-decoration: none;">Gli ultimi rituali collettivi</a>
@@ -132,6 +154,9 @@
 
           <!-- Card Articolo 11 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/11/articolo-11.html">
+              <img src="articoli/11/banner/banner11a.jpg" alt="Banner Una cosa piccola, ma buona" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Articoli</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/11/articolo-11.html" style="color: #464228; text-decoration: none;">Una cosa piccola, ma buona</a>
@@ -147,6 +172,9 @@
 
           <!-- Card Articolo 12 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/12/articolo-12.html">
+              <img src="articoli/12/banner/banner12a.jpg" alt="Banner Intermittenze della controcultura" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Articoli</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/12/articolo-12.html" style="color: #464228; text-decoration: none;">Intermittenze della controcultura</a>
@@ -172,6 +200,9 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
           <!-- Card Racconto 2 -->
           <article class="animato-base" style="border: 1px solid rgba(247, 243, 235, 0.35); padding: 25px; background-color: rgba(247, 243, 235, 0.04);">
+            <a href="articoli/2/articolo-2.html">
+              <img src="articoli/2/banner/banner2a.jpg" alt="Banner Henna, vorrei scriverti un messaggio" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; opacity: 0.8; text-transform: uppercase;">Racconti</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/2/articolo-2.html" style="color: inherit; text-decoration: none;">Henna, vorrei scriverti un messaggio</a>
@@ -187,6 +218,9 @@
 
           <!-- Card Racconto 6 -->
           <article class="animato-base" style="border: 1px solid rgba(247, 243, 235, 0.35); padding: 25px; background-color: rgba(247, 243, 235, 0.04);">
+            <a href="articoli/6/articolo-6.html">
+              <img src="articoli/6/banner/banner6a.jpg" alt="Banner Le mele marce" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; opacity: 0.8; text-transform: uppercase;">Racconti</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/6/articolo-6.html" style="color: inherit; text-decoration: none;">Le mele marce</a>
@@ -202,6 +236,9 @@
 
           <!-- Card Racconto 8 -->
           <article class="animato-base" style="border: 1px solid rgba(247, 243, 235, 0.35); padding: 25px; background-color: rgba(247, 243, 235, 0.04);">
+            <a href="articoli/8/articolo-8.html">
+              <img src="articoli/8/banner/banner8a.jpg" alt="Banner Restauro" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; opacity: 0.8; text-transform: uppercase;">Racconti</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/8/articolo-8.html" style="color: inherit; text-decoration: none;">Restauro</a>
@@ -217,6 +254,9 @@
 
           <!-- Card Racconto 9 -->
           <article class="animato-base" style="border: 1px solid rgba(247, 243, 235, 0.35); padding: 25px; background-color: rgba(247, 243, 235, 0.04);">
+            <a href="articoli/9/articolo-9.html">
+              <img src="articoli/9/banner/banner9a.jpg" alt="Banner Culodritto e caligine" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; opacity: 0.8; text-transform: uppercase;">Racconti</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/9/articolo-9.html" style="color: inherit; text-decoration: none;">Culodritto e caligine</a>
@@ -242,6 +282,9 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
           <!-- Card Poesia 4 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/4/articolo-4.html">
+              <img src="articoli/4/banner/banner4a.jpg" alt="Banner Gonfiano i polmoni" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Poesie</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/4/articolo-4.html" style="color: #464228; text-decoration: none;">Gonfiano i polmoni</a>
@@ -257,6 +300,9 @@
 
           <!-- Card Poesia 7 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/7/articolo-7.html">
+              <img src="articoli/7/banner/banner7a.jpg" alt="Banner Coperta stonata" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Poesie</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/7/articolo-7.html" style="color: #464228; text-decoration: none;">Coperta stonata</a>
@@ -272,6 +318,9 @@
 
           <!-- Card Poesia 10 -->
           <article class="animato-base" style="border: 1px solid #464228; padding: 25px; background-color: rgba(70, 66, 40, 0.03);">
+            <a href="articoli/10/articolo-10.html">
+              <img src="articoli/10/banner/banner10a.jpg" alt="Banner Vespro" class="card-banner">
+            </a>
             <span class="caption" style="font-size: 0.85rem; color: #6e6843; text-transform: uppercase;">Poesie</span>
             <h2 style="font-size: 1.6rem; margin: 12px 0 8px 0; text-transform: none;">
               <a href="articoli/10/articolo-10.html" style="color: #464228; text-decoration: none;">Vespro</a>
